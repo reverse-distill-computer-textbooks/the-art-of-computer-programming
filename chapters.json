@@ -1,6 +1,92 @@
 {
-  "title": "Mathematical Algorithm Design — Study Guide",
-  "chapters": [
+  "parts": [
+    {
+      "title": "Volume 1 · Fundamental Algorithms",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-01",
+              "number": 1,
+              "title": "Basic Concepts",
+              "path": "chapters/ch-01.md",
+              "source": "https://www.informit.com/store/art-of-computer-programming-volume-1-fundamental-algorithms-9780133489330"
+            },
+            {
+              "id": "ch-02",
+              "number": 2,
+              "title": "Information Structures",
+              "path": "chapters/ch-02.md",
+              "source": "https://www.informit.com/store/art-of-computer-programming-volume-1-fundamental-algorithms-9780133489330"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Volume 2 · Seminumerical Algorithms",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-03",
+              "number": 3,
+              "title": "Random Numbers",
+              "path": "chapters/ch-03.md",
+              "source": "https://www.informit.com/store/art-of-computer-programming-volume-2-seminumerical-9780201896848"
+            },
+            {
+              "id": "ch-04",
+              "number": 4,
+              "title": "Arithmetic",
+              "path": "chapters/ch-04.md",
+              "source": "https://www.informit.com/store/art-of-computer-programming-volume-2-seminumerical-9780201896848"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Volume 3 · Sorting and Searching",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-05",
+              "number": 5,
+              "title": "Sorting",
+              "path": "chapters/ch-05.md",
+              "source": "https://www.informit.com/store/art-of-computer-programming-volume-3-sorting-and-searching-9780133488838"
+            },
+            {
+              "id": "ch-06",
+              "number": 6,
+              "title": "Searching",
+              "path": "chapters/ch-06.md",
+              "source": "https://www.informit.com/store/art-of-computer-programming-volume-3-sorting-and-searching-9780133488838"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Volume 4 · Published Combinatorial Algorithms",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-07",
+              "number": 7,
+              "title": "Combinatorial Searching",
+              "path": "chapters/ch-07.md",
+              "source": "https://cs.stanford.edu/~knuth/taocp.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
     {
       "id": "chapter-01",
       "title": "Algorithms as mathematical objects",

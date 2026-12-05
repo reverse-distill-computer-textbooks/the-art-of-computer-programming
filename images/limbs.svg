@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="175" viewBox="0 0 650 175" role="img" aria-labelledby="title desc">
+  <title id="title">Decoding little-endian base-100 limbs</title>
+  <desc id="desc">For limbs 86, 29, and 27, multiply by 1, 100, and 10000 respectively and sum to get 272986.</desc>
+  <rect width="650" height="175" rx="12" fill="#eff6ff"/>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" fill="#172639">
+    <text x="325" y="32" font-size="19" font-weight="700">The lowest-weight limb is stored first</text>
+    <g fill="#d3e9fc"><rect x="70" y="48" width="146" height="50" rx="7"/><rect x="252" y="48" width="146" height="50" rx="7"/><rect x="434" y="48" width="146" height="50" rx="7"/></g>
+    <text x="143" y="80" font-size="20">86 × 1</text><text x="325" y="80" font-size="20">29 × 100</text><text x="507" y="80" font-size="20">27 × 10000</text>
+    <text x="325" y="140" font-size="20">Sum = 272986</text>
+  </g>
+</svg>
